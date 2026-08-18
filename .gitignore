@@ -1,0 +1,77 @@
+﻿# =========================
+# Dependencies / builds
+# =========================
+node_modules/
+dist/
+build/
+.coverage/
+
+# =========================
+# Env / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# Supabase secrets (never commit)
+supabase/.secrets.env
+
+# =========================
+# Supabase local dev artifacts
+# =========================
+supabase/.temp/
+supabase/.branches/
+
+# Supabase functions local/disabled artifacts
+supabase/functions/*__disabled/
+supabase/functions/import_map.json
+
+# =========================
+# Test artifacts
+# =========================
+playwright-report/
+test-results/
+coverage/
+
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# =========================
+# OS / editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# =========================
+# Backups / dumps
+# =========================
+*.bak
+*.bak*
+
+# Ignore DB dumps
+db-migration/*.dump
+db-migration/*.sql.dump
+*.dump
+
+# Ignore local-only seed
+db-migration/seed_public.sql
+db-migration/data.sql
+# =========================
+# .NET generated artifacts
+# =========================
+**/bin/
+**/obj/
+**/out/
+
+# =========================
+# Playwright authenticated state
+# =========================
+tests/.auth/

@@ -1,0 +1,13 @@
+[
+  "/guard",
+  "/dashboard",
+  "/dashboard/material-inward/gate-entry",
+  "/dashboard/document-management/label-master",
+  "/dashboard/document-management/ai-assistant",
+
+  "/dashboard/quality-control/area-material-assignment",
+  "/dashboard/quality-control/area-equipment-cleaning",
+  "/dashboard/quality-control/sampling-line-clearance",
+  "/dashboard/quality-control/picking",
+  "/dashboard/quality-control/qc-sampling"
+]

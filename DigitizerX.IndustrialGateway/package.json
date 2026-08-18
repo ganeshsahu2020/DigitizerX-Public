@@ -1,0 +1,22 @@
+{
+  "name": "digitizerx-industrial-gateway",
+  "version": "1.0.0",
+  "description": "DigitizerX Industrial Gateway - simple HTTP bridge for PLC / balance tags",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "digitizerx",
+    "industrial",
+    "gateway",
+    "plc",
+    "weighing-balance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

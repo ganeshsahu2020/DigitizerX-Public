@@ -1,0 +1,52 @@
+// Lightweight RPC & view client for QC Sampling
+// Keeps your existing Sampling.jsx intact – just import these 3 helpers.
+
+import {supabase} from "./supabaseClient";
+
+// --- Complete (uses SECURITY DEFINER fn)
+export async function completeSession(samplingUid){
+  const {data,error}=await supabase.rpc("fn_qc_sampling_complete",{p_sampling_uid:samplingUid});
+  return {data,error}; // data is JSONB summary from the fn
+}
+
+// --- Reallocate (soft/hard). If you pass {wipe:true}, it wipes session labels/weights.
+export async function reallocateToSource(samplingUid,opts){
+  const wipe=!!(opts&&opts.wipe);
+  const {data,error}=await supabase.rpc("fn_qc_sampling_reallocate",{
+    p_sampling_uid:samplingUid,
+    p_wipe_session:wipe
+  });
+  return {data,error}; // {sampling_uid,status,wiped}
+}
+
+// --- Dashboard row (full view with rich fields)
+export async function getDashboard(samplingUid){
+  const sel=[
+    "sampling_uid",
+    // movement/minimal
+    "qty_to_reallocate_minimal",
+    "from_location","to_location","last_move_qty","last_move_at",
+    // richer computed reallocation (uses pk.total_qty or required_qty)
+    "qty_to_reallocate_rich",
+    // session essentials
+    "status","required_qty","loss_qty","loss_reason",
+    "serial_code","material_code","item_batch_no","pick_uid","area_uid",
+    // balance snapshot
+    "balance_id","balance_model","balance_capacity","balance_uom",
+    // selected aggregates
+    "weights_net_kg","selected_mass_kg","selected_vol_l",
+    // timestamps
+    "created_at","completed_at"
+  ].join(",");
+
+  const {data,error}=await supabase
+    .from("vw_qc_sampling_dashboard_full")
+    .select(sel)
+    .eq("sampling_uid",samplingUid)
+    .maybeSingle();
+
+  return {data,error};
+}
+
+// (Optional) Convenience alias if you used this name elsewhere
+export const fetchDashboardRow=getDashboard;

@@ -1,0 +1,180 @@
+﻿
+   286:7   error  'tryParseFlowFromAnswer' is assigned a value but never used  no-unused-vars
+   10:74  error  'RotateCw' is defined but never used             no-unused-vars
+   17:7   error  'rankStatus' is assigned a value but never used  no-unused-vars
+   21:7   error  'isOpenLike' is assigned a value but never used  no-unused-vars
+  139:3   error  'showExport' is assigned a value but never used  no-unused-vars
+  302:11  error  'gate' is assigned a value but never used        no-unused-vars
+  303:11  error  'veh' is assigned a value but never used         no-unused-vars
+  304:11  error  'mat' is assigned a value but never used         no-unused-vars
+  305:11  error  'wc' is assigned a value but never used          no-unused-vars
+  324:9   error  'summary' is assigned a value but never used     no-unused-vars
+  229:16  error  's' is defined but never used                                                                   
+no-unused-vars
+    5:44  error  'Database' is defined but never used            no-unused-vars
+  197:9   error  'resumeTTS' is assigned a value but never used  no-unused-vars
+  124:9  error  'goSchedule' is assigned a value but never used  no-unused-vars
+  406:9    error  'addChecklistRow' is assigned a value but never used             no-unused-vars
+  407:9    error  'onCommitRow' is assigned a value but never used                 no-unused-vars
+  217:10  error  'volCalc' is assigned a value but never used             no-unused-vars
+  237:10  error  'loadingLinesKey' is assigned a value but never used     no-unused-vars
+  237:26  error  'setLoadingLinesKey' is assigned a value but never used  no-unused-vars
+  522:14  error  't' is defined but never used  no-unused-vars
+  890:55  error  'm' is defined but never used  no-unused-vars
+   50:7   error  'getBalancesByArea' is assigned a value but never used  no-unused-vars
+  896:28  error  'snapshot' is assigned a value but never used           no-unused-vars
+   52:7   error  'TONES' is assigned a value but never used          no-unused-vars
+  320:10  error  'lastAnswerRaw' is assigned a value but never used  no-unused-vars
+  328:15  error  'setTone' is assigned a value but never used        no-unused-vars
+  531:13  error  'autoTable' is assigned a value but never used      no-unused-vars
+  312:45  error  '_' is defined but never used   no-unused-vars
+  312:67  error  '_a' is defined but never used  no-unused-vars
+  561:9   error  'mmToPx' is assigned a value but never used             no-unused-vars
+  832:19  error  'created_by' is assigned a value but never used         no-unused-vars
+  832:31  error  'created_by_email' is assigned a value but never used   no-unused-vars
+  832:49  error  'created_by_emp_id' is assigned a value but never used  no-unused-vars
+  832:68  error  'updated_by' is assigned a value but never used         no-unused-vars
+  832:80  error  'updated_by_email' is assigned a value but never used   no-unused-vars
+  832:98  error  'updated_by_emp_id' is assigned a value but never used  no-unused-vars
+    7:92  error  'ExternalLink' is defined but never used        no-unused-vars
+    9:3   error  'ChevronLeft' is defined but never used         no-unused-vars
+    9:16  error  'ChevronRight' is defined but never used        no-unused-vars
+    9:30  error  'MoreVertical' is defined but never used        no-unused-vars
+   24:7   error  'SUPA_URL' is assigned a value but never used   no-unused-vars
+  323:82  error  'selectedAssetCodes' is defined but never used  no-unused-vars
+   11:28  error  'Home' is defined but never used                  no-unused-vars
+   11:77  error  'ChevronDown' is defined but never used           no-unused-vars
+   12:3   error  'Download' is defined but never used              no-unused-vars
+   12:13  error  'Upload' is defined but never used                no-unused-vars
+   12:21  error  'Edit3' is defined but never used                 no-unused-vars
+   12:28  error  'QrCode' is defined but never used                no-unused-vars
+   12:36  error  'Copy' is defined but never used                  no-unused-vars
+   12:42  error  'ExternalLink' is defined but never used          no-unused-vars
+   12:56  error  'Database' is defined but never used              no-unused-vars
+   12:66  error  'Info' is defined but never used                  no-unused-vars
+   12:72  error  'AlertTriangle' is defined but never used         no-unused-vars
+   13:3   error  'Trash2' is defined but never used                no-unused-vars
+   13:11  error  'X' is defined but never used                     no-unused-vars
+  279:16  error  'setBusy' is assigned a value but never used      no-unused-vars
+  831:9   error  'downloadCSV' is assigned a value but never used  no-unused-vars
+   6:42  error  'Layers' is defined but never used       no-unused-vars
+   6:50  error  'ChevronDown' is defined but never used  no-unused-vars
+  11:8   error  'logo' is defined but never used         no-unused-vars
+   6:11  error  'X' is defined but never used          no-unused-vars
+   6:21  error  'RefreshCw' is defined but never used  no-unused-vars
+   6:45  error  'Home' is defined but never used       no-unused-vars
+   6:64  error  'Gauge' is defined but never used      no-unused-vars
+   6:71  error  'Eye' is defined but never used        no-unused-vars
+  26:24  error  'status' is defined but never used     no-unused-vars
+    7:54  error  'ChevronDown' is defined but never used             no-unused-vars
+    8:36  error  'Home' is defined but never used                    no-unused-vars
+    8:51  error  'Building2' is defined but never used               no-unused-vars
+    8:62  error  'Tag' is defined but never used                     no-unused-vars
+    8:67  error  'Layers' is defined but never used                  no-unused-vars
+  457:32  error  't' is defined but never used                       no-unused-vars
+  833:9   error  'filterOptions' is assigned a value but never used  no-unused-vars
+   12:8   error  'toast' is defined but never used                   no-unused-vars
+   25:3   error  'ChevronDown' is defined but never used             no-unused-vars
+   30:3   error  'RefreshCw' is defined but never used               no-unused-vars
+   31:3   error  'Tag' is defined but never used                     no-unused-vars
+   32:3   error  'Layers' is defined but never used                  no-unused-vars
+   36:3   error  'BarChart3' is defined but never used               no-unused-vars
+   37:3   error  'Home' is defined but never used                    no-unused-vars
+   38:3   error  'Activity' is defined but never used                no-unused-vars
+   40:3   error  'Shield' is defined but never used                  no-unused-vars
+   41:3   error  'Info' is defined but never used                    no-unused-vars
+  176:7   error  'SkeletonBlock' is assigned a value but never used  no-unused-vars
+  343:10  error  'user' is assigned a value but never used           no-unused-vars
+  449:9   error  'requestClose' is assigned a value but never used                no-unused-vars
+  659:9  error  'loadAlignmentForMaterial' is assigned a value but never used   no-unused-vars
+  665:9  error  'applyAlignmentForMaterial' is assigned a value but never used  no-unused-vars
+   30:10  error  'user' is assigned a value but never used            no-unused-vars
+  304:9   error  'onDragOver' is assigned a value but never used      no-unused-vars
+  513:9   error  'updateTplOpReq' is assigned a value but never used  no-unused-vars
+   159:10  error  'lastEditedAt' is assigned a value but never used   no-unused-vars
+   160:10  error  'lastSavedAt' is assigned a value but never used    no-unused-vars
+   161:10  error  'lastDeletedAt' is assigned a value but never used  no-unused-vars
+  1415:25  error  'lineCost' is assigned a value but never used       no-unused-vars
+  1096:9  error  'retireRecipe' is assigned a value but never used  no-unused-vars
+  762:28  error  'slug' is assigned a value but never used  no-unused-vars
+  267:13  error  'now' is assigned a value but never used  no-unused-vars
+  31:7  error  'sb' is assigned a value but never used  no-unused-vars
+    9:15  error  'DownloadIcon' is defined but never used          no-unused-vars
+  432:12  error  'exportCorrectionsCsv' is defined but never used  no-unused-vars
+  137:9   error  'allTags' is assigned a value but never used  no-unused-vars
+   48:17  error  'setSaving' is assigned a value but never used  no-unused-vars
+  156:32  error  '_' is defined but never used                   no-unused-vars
+  114:10  error  'loadingMasters' is assigned a value but never used     no-unused-vars
+  114:26  error  'setLoadingMasters' is assigned a value but never used  no-unused-vars
+  12:3  error  'Loader2' is defined but never used  no-unused-vars
+    4:43  error  'User2' is defined but never used               no-unused-vars
+    4:49  error  'Building2' is defined but never used           no-unused-vars
+   54:17  error  'setSaving' is assigned a value but never used  no-unused-vars
+  380:9  error  'totalPages' is assigned a value but never used  no-unused-vars
+   13:3   error  'AreaChart' is defined but never used                  no-unused-vars
+   14:3   error  'Area' is defined but never used                       no-unused-vars
+  277:24  error  'setProductFilter' is assigned a value but never used  no-unused-vars
+  278:19  error  'setPoFilter' is assigned a value but never used       no-unused-vars
+  279:20  error  'setEbrFilter' is assigned a value but never used      no-unused-vars
+  280:21  error  'setAreaFilter' is assigned a value but never used     no-unused-vars
+  566:15  error  'tolerance' is assigned a value but never used         no-unused-vars
+  513:9  error  'poDatesArr' is assigned a value but never used  no-unused-vars
+  31:11  error  'gpNo' is assigned a value but never used  no-unused-vars
+  389:9  error  'labelsPreview' is assigned a value but never used  no-unused-vars
+   14:25  error  'useMemo' is defined but never used                         no-unused-vars
+   87:7   error  'isQA' is assigned a value but never used                   no-unused-vars
+  264:14  error  'role' is assigned a value but never used                   no-unused-vars
+  509:9   error  'deriveMiOverallStatus' is assigned a value but never used  no-unused-vars
+    52:7   error  'baseUid' is assigned a value but never used           no-unused-vars
+    96:26  error  'label' is assigned a value but never used             no-unused-vars
+   301:7   error  'REASON_GROUPS' is assigned a value but never used     no-unused-vars
+  1127:24  error  'setShowAssistant' is assigned a value but never used  no-unused-vars
+  2688:10  error  'plantPanelOpen' is assigned a value but never used    no-unused-vars
+  181:10  error  'inspection' is assigned a value but never used  no-unused-vars
+  246:10  error  'balanceRow' is assigned a value but never used                no-unused-vars
+  950:9   error  'deriveDocStatusFromWeigh' is assigned a value but never used  no-unused-vars
+   19:7    error  'debounce' is assigned a value but never used                    no-unused-vars
+  361:9    error  'addChecklistRow' is assigned a value but never used             no-unused-vars
+   68:10  error  'usedSerials' is assigned a value but never used    no-unused-vars
+  157:10  error  'assignmentUid' is assigned a value but never used  no-unused-vars
+   56:7   error  'cut' is assigned a value but never used                    no-unused-vars
+   75:7   error  'normalizeContainerNos' is assigned a value but never used  no-unused-vars
+  297:7   error  'materialRemaining' is assigned a value but never used      no-unused-vars
+  863:11  error  'msg' is assigned a value but never used                    no-unused-vars
+  29:18  error  'data' is assigned a value but never used  no-unused-vars
+  55:10  error  'isVerified' is assigned a value but never used      no-unused-vars
+  57:10  error  'logId' is assigned a value but never used           no-unused-vars
+  69:10  error  'weightBoxes' is assigned a value but never used     no-unused-vars
+  71:10  error  'bdvData' is assigned a value but never used         no-unused-vars
+  72:10  error  'availableUsers' is assigned a value but never used  no-unused-vars
+   4:10  error  'Auth' is defined but never used                 no-unused-vars
+   5:10  error  'ThemeSupa' is defined but never used            no-unused-vars
+  39:10  error  'areaNames' is assigned a value but never used   no-unused-vars
+  52:10  error  'isVerified' is assigned a value but never used  no-unused-vars
+  72:9  error  'uoms' is assigned a value but never used  no-unused-vars
+  2:18  error  'useEffect' is defined but never used  no-unused-vars
+   10:3  error  'XCircle' is defined but never used                   no-unused-vars
+  234:9  error  'parsedStandards' is assigned a value but never used  no-unused-vars
+  50:10  error  'areaNames' is assigned a value but never used  no-unused-vars
+  2:25  error  'useMemo' is defined but never used  no-unused-vars
+  3:10  error  'Link' is defined but never used  no-unused-vars
+    9:3   error  'Sparkles' is defined but never used              no-unused-vars
+   48:7   error  'safeTrim' is assigned a value but never used     no-unused-vars
+  270:10  error  'hoveredPlan' is assigned a value but never used  no-unused-vars
+  420:9   error  'goRegister' is assigned a value but never used   no-unused-vars
+  421:9   error  'goLogin' is assigned a value but never used      no-unused-vars
+  15:3  error  'CheckCircle2' is defined but never used  no-unused-vars
+   3:23  error  'Link' is defined but never used         no-unused-vars
+   8:3   error  'LockKeyhole' is defined but never used  no-unused-vars
+  10:3   error  'BookOpen' is defined but never used     no-unused-vars
+  23:3   error  'XCircle' is defined but never used      no-unused-vars
+  18:3  error  'Users' is defined but never used  no-unused-vars
+  127:9   error  'certRef' is assigned a value but never used           no-unused-vars
+  242:9   error  'completedAtLabel' is assigned a value but never used  no-unused-vars
+  250:9   error  'domainsLabel' is assigned a value but never used      no-unused-vars
+  315:11  error  'HAIR' is assigned a value but never used              no-unused-vars
+  316:11  error  'PAPER' is assigned a value but never used             no-unused-vars
+  180:3  error  'remark' is defined but never used  no-unused-vars
+  25:7  error  'uniq' is assigned a value but never used  no-unused-vars
+
+

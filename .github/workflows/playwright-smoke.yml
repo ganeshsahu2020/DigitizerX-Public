@@ -1,0 +1,140 @@
+# .github/workflows/playwright-smoke.yml
+name: Playwright Smoke
+
+on:
+  push:
+    branches: ["main","production"]
+  pull_request:
+    branches: ["main","production"]
+  workflow_dispatch: {}
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [admin,public_free,public_pro]
+
+    env:
+      BASE_URL: http://127.0.0.1:5173
+      PW_SMOKE: "1"
+      DX_SMOKE_PROFILE: ${{ matrix.profile }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Export Vite env (CI)
+        run: |
+          echo "VITE_SUPABASE_URL=${{ secrets.VITE_SUPABASE_URL }}" >> $GITHUB_ENV
+          echo "VITE_SUPABASE_ANON_KEY=${{ secrets.VITE_SUPABASE_ANON_KEY }}" >> $GITHUB_ENV
+          echo "VITE_APP_URL=${{ secrets.VITE_APP_URL }}" >> $GITHUB_ENV
+          echo "VITE_USE_SUPABASE_PROXY=false" >> $GITHUB_ENV
+
+      - name: Build
+        run: npm run build
+
+      - name: Start preview server
+        run: |
+          nohup npx vite preview --host 127.0.0.1 --port 5173 --strictPort > preview.log 2>&1 &
+          echo "Preview started"
+
+      - name: Wait for app (/login)
+        run: |
+          for i in {1..120}; do
+            if curl -sSf http://127.0.0.1:5173/login | grep -qiE "DigitizerX|Welcome Back|Secure Login"; then
+              echo "Login HTML responded"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "App did not respond with login page in time"
+          echo "---- preview.log ----"
+          cat preview.log || true
+          echo "---- curl /login (last) ----"
+          curl -sv http://127.0.0.1:5173/login || true
+          exit 1
+
+      - name: Set credentials (admin)
+        if: matrix.profile == 'admin'
+        run: |
+          echo "TEST_EMAIL=ganeshchsahu2020@gmail.com" >> $GITHUB_ENV
+          echo "TEST_PASS=${{ secrets.TEST_PASS_ADMIN }}" >> $GITHUB_ENV
+
+      - name: Set credentials (public_free)
+        if: matrix.profile == 'public_free'
+        run: |
+          echo "TEST_EMAIL=rxgibsmt@gmail.com" >> $GITHUB_ENV
+          echo "TEST_PASS=${{ secrets.TEST_PASS_PUBLIC_FREE }}" >> $GITHUB_ENV
+
+      - name: Set credentials (public_pro)
+        if: matrix.profile == 'public_pro'
+        run: |
+          echo "TEST_EMAIL=ganeshchsahu2023@gmail.com" >> $GITHUB_ENV
+          echo "TEST_PASS=${{ secrets.TEST_PASS_PUBLIC_PRO }}" >> $GITHUB_ENV
+
+      # Debug: prove what CI is receiving (admin only)
+      - name: Debug auth inputs (admin only)
+        if: matrix.profile == 'admin'
+        run: |
+          echo "EMAIL=$TEST_EMAIL"
+          echo "PASS_LEN=${#TEST_PASS}"
+          echo "URL=$VITE_SUPABASE_URL"
+
+      # Pre-flight: verify Supabase Auth credentials BEFORE Playwright
+      - name: Auth sanity check (Supabase)
+        run: |
+          node - <<'NODE'
+          const {createClient}=require("@supabase/supabase-js");
+
+          const url=process.env.VITE_SUPABASE_URL;
+          const anon=process.env.VITE_SUPABASE_ANON_KEY;
+          const email=process.env.TEST_EMAIL;
+          const pass=process.env.TEST_PASS;
+
+          if(!url||!anon) throw new Error("Missing VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY");
+          if(!email||!pass) throw new Error("Missing TEST_EMAIL or TEST_PASS");
+
+          const supabase=createClient(url,anon,{auth:{persistSession:false,autoRefreshToken:false}});
+
+          (async()=>{
+            const {error}=await supabase.auth.signInWithPassword({email,password:pass});
+            if(error){
+              console.error("Supabase auth error:",error.message);
+              process.exit(1);
+            }
+            console.log("Supabase auth OK for:",email);
+            await supabase.auth.signOut();
+          })();
+          NODE
+
+      - name: Run smoke tests
+        run: npx playwright test "tests/smoke" --reporter=list
+
+      # Disabled to prevent GitHub Actions storage usage.
+      # Re-enable only when debugging failed smoke tests.
+      # - name: Upload Playwright report
+      #   if: always()
+      #   uses: actions/upload-artifact@v4
+      #   with:
+      #     name: playwright-report-${{ matrix.profile }}
+      #     path: |
+      #       playwright-report
+      #       test-results
+      #       preview.log
+      #     if-no-files-found: ignore

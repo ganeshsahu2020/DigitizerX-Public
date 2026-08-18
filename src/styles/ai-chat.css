@@ -1,0 +1,32 @@
+/* Tight, readable code blocks for AIChatPanel */
+.dx-pre{
+  margin:8px 0;
+  padding:10px 12px;
+  background:#0f172a; /* slate-900 */
+  color:#e5e7eb;       /* slate-200 */
+  border:1px solid #1f2937; /* slate-800 */
+  border-radius:12px;
+  overflow:auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size:12.5px;
+  line-height:1.45;
+  white-space:pre-wrap;
+  word-break:break-word;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+}
+.dx-code{
+  display:block;
+  tab-size:2;
+}
+.dx-icode{
+  padding:0 6px;
+  border-radius:6px;
+  background:#eef2ff; /* indigo-50 */
+  color:#312e81;      /* indigo-900 */
+  border:1px solid #e0e7ff; /* indigo-100 */
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size:12.5px;
+}
+/* Optional link/list polish used by mdToHtml */
+.dx-link{ text-decoration:underline; }
+.dx-list{ margin:6px 0 6px 18px; }

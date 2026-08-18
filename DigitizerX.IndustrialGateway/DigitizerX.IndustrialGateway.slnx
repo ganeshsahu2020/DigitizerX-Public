@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DigitizerX.Gateway.Api/DigitizerX.Gateway.Api.csproj" />
+    <Project Path="src/DigitizerX.Gateway.Core/DigitizerX.Gateway.Core.csproj" />
+  </Folder>
+</Solution>

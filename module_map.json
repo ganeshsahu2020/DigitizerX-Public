@@ -1,0 +1,90 @@
+﻿{
+    "p-ro-cu-re-me-nt":  [
+                             "p-ur-ch-as-eo-rd-er-de-ta-il",
+                             "p-ur-ch-as-eo-rd-er-in-de-x",
+                             "v-en-do-rm-an-ag-em-en-t"
+                         ],
+    "d-oc-um-en-tm-an-ag-em-en-t":  [
+                                        "c-he-ck-li-st-ma-st-er",
+                                        "l-ab-el-ma-st-er"
+                                    ],
+    "u-se-ra-ut-ho-ri-za-ti-on":  [
+                                      "p-as-sw-or-dm-an-ag-em-en-t",
+                                      "r-ol-em-an-ag-em-en-t",
+                                      "s-up-er-ad-mi-np-as-sw-or-dr-es-et",
+                                      "u-se-rm-an-ag-em-en-t"
+                                  ],
+    "f-in-an-ce":  [
+                       "i-nv-oi-ce-ma-na-ge-me-nt"
+                   ],
+    "e-ng-in-ee-ri-ng":  [
+                             "a-ss-et-ma-na-ge-me-nt",
+                             "b-re-ak-do-wn-ma-na-ge-me-nt",
+                             "c-om-pl-ia-nc-ea-ud-it-mo-du-le",
+                             "e-nv-ir-on-me-nt-al-mo-ni-to-ri-ng-in-te-gr-at-io-n",
+                             "i-nv-en-to-ry-sp-ar-ep-ar-ts-ma-na-ge-me-nt",
+                             "p-ms-ch-ed-ul-er",
+                             "w-or-ko-rd-er-sm-an-ag-em-en-t"
+                         ],
+    "w-ei-gh-in-gb-al-an-ce":  [
+                                   "d-ai-ly-ve-ri-fi-ca-ti-on-lo-g",
+                                   "d-ai-ly-ve-ri-fi-ca-ti-on-ma-st-er",
+                                   "e-cc-en-tr-ic-it-yt-es-t",
+                                   "l-in-ea-ri-ty-te-st",
+                                   "l-og-pa-ge",
+                                   "m-on-th-ly-ca-li-br-at-io-nm-as-te-r",
+                                   "m-on-th-ly-ca-li-br-at-io-np-ro-ce-ss",
+                                   "r-ep-ea-ta-bi-li-ty-un-ce-rt-ai-nt-yt-es-t",
+                                   "s-ta-nd-ar-dw-ei-gh-tm-as-te-r",
+                                   "v-er-if-ic-at-io-np-ag-e",
+                                   "v-er-if-ic-at-io-ns-ub-mi-ss-io-n",
+                                   "w-ei-gh-in-gb-al-an-ce-ma-st-er",
+                                   "w-ei-gh-in-gm-od-ul-es",
+                                   "w-ei-gh-tb-ox-ma-st-er"
+                               ],
+    "h-r":  [
+                "a-nn-ou-nc-em-en-ts",
+                "a-tt-en-da-nc-em-an-ag-em-en-t",
+                "d-oc-um-en-tm-an-ag-em-en-t",
+                "e-mp-lo-ye-es-el-fs-er-vi-ce",
+                "h-rd-as-hb-oa-rd",
+                "h-rr-ep-or-ts",
+                "h-rs-et-ti-ng-s",
+                "l-ea-ve-ma-na-ge-me-nt",
+                "p-ay-ro-ll-ma-na-ge-me-nt",
+                "p-ay-st-ub-ed-it-or",
+                "p-er-fo-rm-an-ce-re-vi-ew",
+                "r-ec-ru-it-me-nt-ma-na-ge-me-nt",
+                "s-hi-ft-sc-he-du-le-ma-na-ge-me-nt",
+                "t-ra-in-in-gm-an-ag-em-en-t"
+            ],
+    "m-at-er-ia-li-nw-ar-d":  [
+                                  "g-at-ee-nt-ry",
+                                  "g-at-ep-as-si-nd-ex",
+                                  "g-at-ep-as-sm-an-ag-er",
+                                  "g-rn-po-st-in-g",
+                                  "l-ab-el-pr-in-ti-ng",
+                                  "m-at-er-ia-li-ns-pe-ct-io-n",
+                                  "p-al-le-ti-za-ti-on",
+                                  "v-eh-ic-le-in-sp-ec-ti-on",
+                                  "w-ei-gh-tc-ap-tu-re"
+                              ],
+    "m-an-uf-ac-tu-ri-ng":  [
+                                "p-ro-du-ct-bo-m"
+                            ],
+    "q-c":  [
+                "a-re-ae-qu-ip-me-nt-cl-ea-ni-ng",
+                "a-re-am-at-er-ia-la-ss-ig-nm-en-t"
+            ],
+    "m-as-te-rs":  [
+                       "a-re-am-as-te-r",
+                       "d-ep-ar-tm-en-tm-as-te-r",
+                       "e-qu-ip-me-nt-ma-st-er",
+                       "l-oc-at-io-nm-as-te-r",
+                       "m-at-er-ia-lm-an-ag-em-en-t",
+                       "m-at-er-ia-lv-en-do-ra-li-gn-me-nt",
+                       "p-la-nt-ma-st-er",
+                       "s-ub-pl-an-tm-as-te-r",
+                       "u-om-ma-st-er"
+                   ]
+}

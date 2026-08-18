@@ -1,0 +1,29 @@
+# build & deps
+dist/
+node_modules/
+
+# app assets / misc
+knowledge/
+public/*.glb
+public/**/*.glb
+public/**/*.min.*
+
+# config files
+vite.config.*
+tailwind.config.*
+postcss.config.*
+*.config.js
+*.config.cjs
+*.config.mjs
+
+# backend / infra / tooling
+supabase/
+scripts/
+
+# common generated folders
+coverage/
+.tmp/
+.temp/
+.cache/
+.netlify/
+.vercel/

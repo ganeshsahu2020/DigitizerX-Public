@@ -1,0 +1,124 @@
+# supabase/config.toml
+
+# -----------------------------
+# Project (keep default/local)
+# -----------------------------
+project_id = "digitizerx"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[storage]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = [
+  "http://localhost:5173",
+  "http://localhost:5173/login",
+  "http://localhost:5173/verify-email",
+  "http://localhost:5173/update-password",
+  "https://digitizerx.space",
+  "https://digitizerx.space/login",
+  "https://digitizerx.space/verify-email",
+  "https://digitizerx.space/update-password"
+]
+jwt_expiry = 3600
+enable_signup = true
+
+# -----------------------------
+# Functions
+# IMPORTANT:
+# - section name must match folder name under supabase/functions/
+# - entrypoint points to the index file in that folder
+# -----------------------------
+
+# Existing example functions you showed
+[functions.ai-ask]
+enabled = true
+verify_jwt = true
+entrypoint = "./functions/ai-ask/index.ts"
+
+[functions.equipment-public]
+enabled = true
+verify_jwt = true
+import_map = "./functions/equipment-public/deno.json"
+entrypoint = "./functions/equipment-public/index.ts"
+
+# -----------------------------
+# Billing
+# -----------------------------
+
+[functions.create-checkout-session]
+enabled = true
+verify_jwt = true
+entrypoint = "./functions/create-checkout-session/index.ts"
+
+[functions.stripe-webhook]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/stripe-webhook/index.ts"
+
+# -----------------------------
+# Marketing / Email
+# -----------------------------
+
+# Public lead capture
+[functions.lead]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/lead/index.ts"
+
+# Admin-triggered enqueue (your campaign tool)
+[functions.send-campaign]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/send-campaign/index.ts"
+
+# Public contact form sender (Resend direct)
+[functions.contact-email]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/contact-email/index.ts"
+
+# Appointment email sender (Resend direct)
+[functions.schedule-email]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/schedule-email/index.ts"
+
+# Training email sender (Resend direct)
+# NOTE: your folder name is "send_training_email" so the section must match exactly
+[functions.send_training_email]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/send_training_email/index.js"
+
+# Appointment dashboard email sender (Resend direct)
+[functions.send-appointment-email]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/send-appointment-email/index.ts"
+
+# ✅ The worker that drains email_queue and sends (Resend worker)
+# This MUST be verify_jwt=false so you can run it using only x-dx-worker-token
+[functions.mailer-worker]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/mailer-worker/index.ts"

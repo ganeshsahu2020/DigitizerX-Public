@@ -1,0 +1,457 @@
+﻿
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\App.jsx
+   10:1  warning  There should be no empty line within import group  import/order
+   13:1  warning  There should be no empty line within import group  import/order
+   16:1  warning  There should be no empty line within import group  import/order
+   19:1  warning  There should be no empty line within import group  import/order
+  225:7  warning  Unexpected console statement                       no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\AIChatPanel.jsx
+   286:7   error    'tryParseFlowFromAnswer' is assigned a value but never used  no-unused-vars
+   696:25  warning  Unexpected console statement                                 no-console
+   742:25  warning  Unexpected console statement                                 no-console
+  1120:21  error    Component definition is missing display name                 react/display-name
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\InboundPOFlow.jsx
+   10:74  error  'RotateCw' is defined but never used             no-unused-vars
+   17:7   error  'rankStatus' is assigned a value but never used  no-unused-vars
+   21:7   error  'isOpenLike' is assigned a value but never used  no-unused-vars
+  139:3   error  'showExport' is assigned a value but never used  no-unused-vars
+  302:11  error  'gate' is assigned a value but never used        no-unused-vars
+  303:11  error  'veh' is assigned a value but never used         no-unused-vars
+  304:11  error  'mat' is assigned a value but never used         no-unused-vars
+  305:11  error  'wc' is assigned a value but never used          no-unused-vars
+  324:9   error  'summary' is assigned a value but never used     no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\LandingPage.jsx
+   831:5   warning  React Hook useMemo has an unnecessary dependency: 'isMobile'. Either exclude it or remove the dependency array  react-hooks/exhaustive-deps
+  1631:64  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                 react/no-unescaped-entities
+  1635:96  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                 react/no-unescaped-entities
+  1684:17  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                 react/no-unescaped-entities
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\Login.jsx
+  228:60   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  452:23   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  452:118  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\ModuleRenderer.jsx
+  229:16  error  's' is defined but never used                                    no-unused-vars
+  566:38  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  566:61  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\PalletAIReport.jsx
+    5:44  error  'Database' is defined but never used            no-unused-vars
+  197:9   error  'resumeTTS' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\TailwindTest.jsx
+  5:3  warning  Unexpected console statement  no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\TestSupabase.jsx
+  13:9  warning  Unexpected console statement  no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\WebAvatar.jsx
+  65:19  error  Component definition is missing display name  react/display-name
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\public\PublicHeader.jsx
+  124:9  error  'goSchedule' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\AreaEquipmentCleaning.jsx
+  272:34   warning  React Hook useEffect has a missing dependency: 'reloadTable'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  406:9    error    'addChecklistRow' is assigned a value but never used                                                            no-unused-vars
+  407:9    error    'onCommitRow' is assigned a value but never used                                                                no-unused-vars
+  854:133  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                 react/no-unescaped-entities
+  854:151  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                 react/no-unescaped-entities
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\AreaProcessOrderAssignment.jsx
+   407:95  warning  React Hook useEffect has a missing dependency: 'poInfo'. Either include it or remove the dependency array                                                                                                                                       react-hooks/exhaustive-deps
+   823:7   warning  React Hook useMemo has an unnecessary dependency: 'preview'. Either exclude it or remove the dependency array. Outer scope values like 'preview' aren't valid dependencies because mutating them doesn't re-render the component                react-hooks/exhaustive-deps
+   846:7   warning  React Hook useMemo has an unnecessary dependency: 'selApoa'. Either exclude it or remove the dependency array. Outer scope values like 'selApoa' aren't valid dependencies because mutating them doesn't re-render the component                react-hooks/exhaustive-deps
+   878:7   warning  React Hook useMemo has an unnecessary dependency: 'selPo'. Either exclude it or remove the dependency array. Outer scope values like 'selPo' aren't valid dependencies because mutating them doesn't re-render the component                    react-hooks/exhaustive-deps
+  1040:7   warning  React Hook useMemo has an unnecessary dependency: 'history'. Either exclude it or remove the dependency array. Outer scope values like 'history' aren't valid dependencies because mutating them doesn't re-render the component                react-hooks/exhaustive-deps
+  1061:7   warning  React Hook useMemo has an unnecessary dependency: 'historySelApoa'. Either exclude it or remove the dependency array. Outer scope values like 'historySelApoa' aren't valid dependencies because mutating them doesn't re-render the component  react-hooks/exhaustive-deps
+  1127:7   warning  React Hook useMemo has an unnecessary dependency: 'historySelPo'. Either exclude it or remove the dependency array. Outer scope values like 'historySelPo' aren't valid dependencies because mutating them doesn't re-render the component      react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\IssueToProduction.jsx
+  194:31  warning  React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\LineClearance.jsx
+  1143:7  warning  React Hook useMemo has unnecessary dependencies: 'lcPersist' and 'lcRows'. Either exclude them or remove the dependency array. Outer scope values like 'lcPersist' aren't valid dependencies because mutating them doesn't re-render the component  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\MaterialDispensing.jsx
+   217:10  error    'volCalc' is assigned a value but never used                                                                                              no-unused-vars
+   237:10  error    'loadingLinesKey' is assigned a value but never used                                                                                      no-unused-vars
+   237:26  error    'setLoadingLinesKey' is assigned a value but never used                                                                                   no-unused-vars
+   370:5   warning  React Hook useEffect has a missing dependency: 'loadSerials'. Either include it or remove the dependency array                            react-hooks/exhaustive-deps
+   396:5   warning  React Hook useEffect has a missing dependency: 'clearAllSession'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+   423:5   warning  React Hook useEffect has a missing dependency: 'clearAllSession'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+   454:5   warning  React Hook useEffect has a missing dependency: 'poOptions'. Either include it or remove the dependency array                              react-hooks/exhaustive-deps
+   454:34  warning  React Hook useEffect has a complex expression in the dependency array. Extract it to a separate variable so it can be statically checked  react-hooks/exhaustive-deps
+   476:5   warning  React Hook useEffect has a missing dependency: 'clearAllSession'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+   506:5   warning  React Hook useEffect has a missing dependency: 'clearAllSession'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+  1178:34  warning  React Hook useEffect has a missing dependency: 'loadPreview'. Either include it or remove the dependency array                            react-hooks/exhaustive-deps
+  1213:5   warning  React Hook useEffect has a missing dependency: 'loadHistory'. Either include it or remove the dependency array                            react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\MaterialPicking.jsx
+  522:14  error    't' is defined but never used                                                                                   no-unused-vars
+  685:34  warning  React Hook useEffect has a missing dependency: 'loadPreview'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  890:55  error    'm' is defined but never used                                                                                   no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\MaterialStaging.jsx
+   50:7   error    'getBalancesByArea' is assigned a value but never used                                                                 no-unused-vars
+  384:5   warning  React Hook useEffect has a missing dependency: 'loadMaterials'. Either include it or remove the dependency array       react-hooks/exhaustive-deps
+  416:5   warning  React Hook useEffect has a missing dependency: 'loadBatches'. Either include it or remove the dependency array         react-hooks/exhaustive-deps
+  473:5   warning  React Hook useEffect has a missing dependency: 'loadLabels'. Either include it or remove the dependency array          react-hooks/exhaustive-deps
+  577:5   warning  React Hook useEffect has a missing dependency: 'recomputeCanFinish'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  639:5   warning  React Hook useEffect has a missing dependency: 'loadPreview'. Either include it or remove the dependency array         react-hooks/exhaustive-deps
+  718:5   warning  React Hook useEffect has a missing dependency: 'loadHistory'. Either include it or remove the dependency array         react-hooks/exhaustive-deps
+  896:28  error    'snapshot' is assigned a value but never used                                                                          no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Dispensing\StageOutRelocate.jsx
+  359:5  warning  React Hook useEffect has a missing dependency: 'loadHistory'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\DocumentManagement\AIReport.jsx
+   46:28  error  Unnecessary escape character: \"                    no-useless-escape
+   46:44  error  Unnecessary escape character: \"                    no-useless-escape
+   52:7   error  'TONES' is assigned a value but never used          no-unused-vars
+  320:10  error  'lastAnswerRaw' is assigned a value but never used  no-unused-vars
+  328:15  error  'setTone' is assigned a value but never used        no-unused-vars
+  531:13  error  'autoTable' is assigned a value but never used      no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\DocumentManagement\CheckListMaster.jsx
+  312:45  error  '_' is defined but never used   no-unused-vars
+  312:67  error  '_a' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\DocumentManagement\LabelMaster.jsx
+   45:17  error  Unnecessary escape character: \-                        no-useless-escape
+  174:25  error  Unnecessary escape character: \$                        no-useless-escape
+  174:28  error  Unnecessary escape character: \*                        no-useless-escape
+  174:30  error  Unnecessary escape character: \+                        no-useless-escape
+  174:34  error  Unnecessary escape character: \.                        no-useless-escape
+  174:36  error  Unnecessary escape character: \/                        no-useless-escape
+  561:9   error  'mmToPx' is assigned a value but never used             no-unused-vars
+  832:19  error  'created_by' is assigned a value but never used         no-unused-vars
+  832:31  error  'created_by_email' is assigned a value but never used   no-unused-vars
+  832:49  error  'created_by_emp_id' is assigned a value but never used  no-unused-vars
+  832:68  error  'updated_by' is assigned a value but never used         no-unused-vars
+  832:80  error  'updated_by_email' is assigned a value but never used   no-unused-vars
+  832:98  error  'updated_by_emp_id' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\AssetManagement.jsx
+    7:92  error    'ExternalLink' is defined but never used                                                                                              no-unused-vars
+    9:3   error    'ChevronLeft' is defined but never used                                                                                               no-unused-vars
+    9:16  error    'ChevronRight' is defined but never used                                                                                              no-unused-vars
+    9:30  error    'MoreVertical' is defined but never used                                                                                              no-unused-vars
+   24:7   error    'SUPA_URL' is assigned a value but never used                                                                                         no-unused-vars
+  144:92  error    Unnecessary escape character: \"                                                                                                      no-useless-escape
+  323:82  error    'selectedAssetCodes' is defined but never used                                                                                        no-unused-vars
+  852:6   warning  React Hook useEffect has missing dependencies: 'loadLookups' and 'refreshAssets'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  860:6   warning  React Hook useEffect has a missing dependency: 'rows.length'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\BreakdownManagement.jsx
+   11:28  error    'Home' is defined but never used                                                                                                                                                                                             no-unused-vars
+   11:77  error    'ChevronDown' is defined but never used                                                                                                                                                                                      no-unused-vars
+   12:3   error    'Download' is defined but never used                                                                                                                                                                                         no-unused-vars
+   12:13  error    'Upload' is defined but never used                                                                                                                                                                                           no-unused-vars
+   12:21  error    'Edit3' is defined but never used                                                                                                                                                                                            no-unused-vars
+   12:28  error    'QrCode' is defined but never used                                                                                                                                                                                           no-unused-vars
+   12:36  error    'Copy' is defined but never used                                                                                                                                                                                             no-unused-vars
+   12:42  error    'ExternalLink' is defined but never used                                                                                                                                                                                     no-unused-vars
+   12:56  error    'Database' is defined but never used                                                                                                                                                                                         no-unused-vars
+   12:66  error    'Info' is defined but never used                                                                                                                                                                                             no-unused-vars
+   12:72  error    'AlertTriangle' is defined but never used                                                                                                                                                                                    no-unused-vars
+   13:3   error    'Trash2' is defined but never used                                                                                                                                                                                           no-unused-vars
+   13:11  error    'X' is defined but never used                                                                                                                                                                                                no-unused-vars
+  261:6   warning  React Hook useEffect has a missing dependency: 'urlFor'. Either include it or remove the dependency array. If 'urlFor' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+  279:16  error    'setBusy' is assigned a value but never used                                                                                                                                                                                 no-unused-vars
+  831:9   error    'downloadCSV' is assigned a value but never used                                                                                                                                                                             no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\ComplianceAuditModule.jsx
+   6:42  error  'Layers' is defined but never used       no-unused-vars
+   6:50  error  'ChevronDown' is defined but never used  no-unused-vars
+  11:8   error  'logo' is defined but never used         no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\EnvironmentalMonitoringIntegration.jsx
+   6:11  error  'X' is defined but never used          no-unused-vars
+   6:21  error  'RefreshCw' is defined but never used  no-unused-vars
+   6:45  error  'Home' is defined but never used       no-unused-vars
+   6:64  error  'Gauge' is defined but never used      no-unused-vars
+   6:71  error  'Eye' is defined but never used        no-unused-vars
+  26:24  error  'status' is defined but never used     no-unused-vars
+  59:20  error  Unnecessary escape character: \"       no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\InventorySparePartsManagement.jsx
+    7:54  error    'ChevronDown' is defined but never used                                                                      no-unused-vars
+    8:36  error    'Home' is defined but never used                                                                             no-unused-vars
+    8:51  error    'Building2' is defined but never used                                                                        no-unused-vars
+    8:62  error    'Tag' is defined but never used                                                                              no-unused-vars
+    8:67  error    'Layers' is defined but never used                                                                           no-unused-vars
+   55:20  error    Unnecessary escape character: \"                                                                             no-useless-escape
+  404:36  warning  React Hook useEffect has a missing dependency: 'fetchAll'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  457:32  error    't' is defined but never used                                                                                no-unused-vars
+  833:9   error    'filterOptions' is assigned a value but never used                                                           no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\PMScheduler.jsx
+   12:8   error    'toast' is defined but never used                                                                                 no-unused-vars
+   25:3   error    'ChevronDown' is defined but never used                                                                           no-unused-vars
+   30:3   error    'RefreshCw' is defined but never used                                                                             no-unused-vars
+   31:3   error    'Tag' is defined but never used                                                                                   no-unused-vars
+   32:3   error    'Layers' is defined but never used                                                                                no-unused-vars
+   36:3   error    'BarChart3' is defined but never used                                                                             no-unused-vars
+   37:3   error    'Home' is defined but never used                                                                                  no-unused-vars
+   38:3   error    'Activity' is defined but never used                                                                              no-unused-vars
+   40:3   error    'Shield' is defined but never used                                                                                no-unused-vars
+   41:3   error    'Info' is defined but never used                                                                                  no-unused-vars
+  104:21  error    Unnecessary escape character: \"                                                                                  no-useless-escape
+  176:7   error    'SkeletonBlock' is assigned a value but never used                                                                no-unused-vars
+  343:10  error    'user' is assigned a value but never used                                                                         no-unused-vars
+  415:6   warning  React Hook useEffect has a missing dependency: 'fetchActivity'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Engineering\WorkOrdersManagement.jsx
+  449:9   error  'requestClose' is assigned a value but never used                no-unused-vars
+  622:77  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  622:84  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Finance\InvoiceManagement.jsx
+  136:5  warning  Unexpected console statement                                                                                              no-console
+  636:6  warning  React Hook useMemo has a missing dependency: 'isAlignedMaterialVendor'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  659:9  error    'loadAlignmentForMaterial' is assigned a value but never used                                                             no-unused-vars
+  665:9  error    'applyAlignmentForMaterial' is assigned a value but never used                                                            no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Manufacturing\OperationsAdmin.jsx
+   30:10  error  'user' is assigned a value but never used            no-unused-vars
+  304:9   error  'onDragOver' is assigned a value but never used      no-unused-vars
+  513:9   error  'updateTplOpReq' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Manufacturing\ProductBOM.jsx
+   159:10  error    'lastEditedAt' is assigned a value but never used                                                           no-unused-vars
+   160:10  error    'lastSavedAt' is assigned a value but never used                                                            no-unused-vars
+   161:10  error    'lastDeletedAt' is assigned a value but never used                                                          no-unused-vars
+   513:6   warning  React Hook useEffect has a missing dependency: 'autoQty'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  1415:25  error    'lineCost' is assigned a value but never used                                                               no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Manufacturing\RecipeLink.jsx
+   79:65  error    Unnecessary escape character: \-                                                                            no-useless-escape
+   90:65  error    Unnecessary escape character: \-                                                                            no-useless-escape
+  101:65  error    Unnecessary escape character: \-                                                                            no-useless-escape
+  118:32  warning  React Hook useCallback received a function whose dependencies are unknown. Pass an inline function instead  react-hooks/exhaustive-deps
+  170:9   warning  Unexpected console statement                                                                                no-console
+  178:3   warning  Unexpected console statement                                                                                no-console
+  186:5   warning  Unexpected console statement                                                                                no-console
+  212:7   warning  Unexpected console statement                                                                                no-console
+  215:9   warning  Unexpected console statement                                                                                no-console
+  242:5   warning  Unexpected console statement                                                                                no-console
+  588:7   warning  Unexpected console statement                                                                                no-console
+  589:7   warning  Unexpected console statement                                                                                no-console
+  685:5   warning  Unexpected console statement                                                                                no-console
+  700:7   warning  Unexpected console statement                                                                                no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Manufacturing\RecipeMaster.jsx
+  1096:9  error  'retireRecipe' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Marketing\LandingOneScreen.jsx
+   22:10  error    Unnecessary escape character: \#                                                                               no-useless-escape
+   31:10  error    Unnecessary escape character: \#                                                                               no-useless-escape
+  325:5   warning  React Hook useEffect has a missing dependency: 'fetchLeads'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  762:28  error    'slug' is assigned a value but never used                                                                      no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Marketing\TemplatesAdmin.jsx
+  14:10  error  Unnecessary escape character: \#  no-useless-escape
+  24:10  error  Unnecessary escape character: \#  no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Procurement\PurchaseOrder.jsx
+  267:13  error  'now' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Procurement\PurchaseOrderIndex.jsx
+  70:6  warning  React Hook useEffect has a missing dependency: 'loadInvoices'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\Procurement\VendorManagement.jsx
+  33:1  warning  There should be no empty line within import group  import/order
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\UserAuthorization\PasswordManagement.jsx
+  13:18  error    Unnecessary escape character: \(  no-useless-escape
+  13:20  error    Unnecessary escape character: \)  no-useless-escape
+  13:22  error    Unnecessary escape character: \[  no-useless-escape
+  13:26  error    Unnecessary escape character: \{  no-useless-escape
+  13:28  error    Unnecessary escape character: \}  no-useless-escape
+  58:5   warning  Unexpected console statement      no-console
+  59:5   warning  Unexpected console statement      no-console
+  60:5   warning  Unexpected console statement      no-console
+  61:5   warning  Unexpected console statement      no-console
+  62:5   warning  Unexpected console statement      no-console
+  63:5   warning  Unexpected console statement      no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\UserAuthorization\UserManagement.jsx
+  31:7  error  'sb' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\Announcements.jsx
+  89:54  error  Unnecessary escape character: \-  no-useless-escape
+  95:55  error  Unnecessary escape character: \-  no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\AttendanceManagement.jsx
+    9:15  error  'DownloadIcon' is defined but never used          no-unused-vars
+  432:12  error  'exportCorrectionsCsv' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\DocumentManagement.jsx
+  118:10  warning  React Hook useEffect has a missing dependency: 'reloadDocs'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  137:9   error    'allTags' is assigned a value but never used                                                                   no-unused-vars
+  155:45  error    Unnecessary escape character: \-                                                                               no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\PerformanceReview.jsx
+   48:17  error    'setSaving' is assigned a value but never used                                                                           no-unused-vars
+   84:10  warning  React Hook useEffect has a missing dependency: 'session?.user?.email'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  156:32  error    '_' is defined but never used                                                                                            no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\RecruitmentManagement.jsx
+  114:10  error  'loadingMasters' is assigned a value but never used     no-unused-vars
+  114:26  error  'setLoadingMasters' is assigned a value but never used  no-unused-vars
+  403:41  error  Unnecessary escape character: \-                        no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\ShiftScheduleManagement.jsx
+  12:3  error  'Loader2' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\hr\TrainingManagement.jsx
+    4:43  error  'User2' is defined but never used               no-unused-vars
+    4:49  error  'Building2' is defined but never used           no-unused-vars
+   54:17  error  'setSaving' is assigned a value but never used  no-unused-vars
+  134:45  error  Unnecessary escape character: \-                no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\masters\MaterialManagement.jsx
+  380:9  error  'totalPages' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialanalytics\AIProcessOrderReport.jsx
+  53:28  error  Unnecessary escape character: \"  no-useless-escape
+  53:44  error  Unnecessary escape character: \"  no-useless-escape
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialanalytics\EBRProcessOrderIntelligence.jsx
+   13:3   error    'AreaChart' is defined but never used                                                                                                  no-unused-vars
+   14:3   error    'Area' is defined but never used                                                                                                       no-unused-vars
+  277:24  error    'setProductFilter' is assigned a value but never used                                                                                  no-unused-vars
+  278:19  error    'setPoFilter' is assigned a value but never used                                                                                       no-unused-vars
+  279:20  error    'setEbrFilter' is assigned a value but never used                                                                                      no-unused-vars
+  280:21  error    'setAreaFilter' is assigned a value but never used                                                                                     no-unused-vars
+  566:15  error    'tolerance' is assigned a value but never used                                                                                         no-unused-vars
+  579:5   warning  React Hook useMemo has a missing dependency: 'resolveArea'. Either include it or remove the dependency array                           react-hooks/exhaustive-deps
+  670:5   warning  React Hook useMemo has missing dependencies: 'resolveArea' and 'resolveEquipment'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialanalytics\MaterialIntelligence.jsx
+  275:13  warning  Unexpected console statement                                                                                          no-console
+  294:5   warning  React Hook useEffect has a missing dependency: 'computeTimeWindow'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialanalytics\SCMIntelligence.jsx
+  260:11  warning  Unexpected console statement                                                                                     no-console
+  304:5   warning  React Hook useEffect has a missing dependency: 'getRange'. Either include it or remove the dependency array      react-hooks/exhaustive-deps
+  669:5   warning  React Hook useMemo has a missing dependency: 'getVendorLabel'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialinward\Palletization.jsx
+  2571:57  warning  React Hook useMemo has a missing dependency: 'sortByPolicy'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  2572:63  warning  React Hook useMemo has a missing dependency: 'sortByPolicy'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\materialinward\WeightCapture.jsx
+  363:5  warning  React Hook useCallback has a missing dependency: 'enhanceMaterialForWeigh'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\DailyVerificationLog.jsx
+  223:5  warning  React Hook useEffect has a missing dependency: 'loadStatic'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\LogPage.jsx
+   55:10  error    'isVerified' is assigned a value but never used                                                                    no-unused-vars
+   57:10  error    'logId' is assigned a value but never used                                                                         no-unused-vars
+   69:10  error    'weightBoxes' is assigned a value but never used                                                                   no-unused-vars
+   71:10  error    'bdvData' is assigned a value but never used                                                                       no-unused-vars
+   72:10  error    'availableUsers' is assigned a value but never used                                                                no-unused-vars
+  143:6   warning  React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array       react-hooks/exhaustive-deps
+  339:6   warning  React Hook useEffect has a missing dependency: 'checklistItems'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\VerificationPage.jsx
+    4:10  error    'Auth' is defined but never used                                                                                   no-unused-vars
+    5:10  error    'ThemeSupa' is defined but never used                                                                              no-unused-vars
+   39:10  error    'areaNames' is assigned a value but never used                                                                     no-unused-vars
+   52:10  error    'isVerified' is assigned a value but never used                                                                    no-unused-vars
+   83:9   warning  Unexpected console statement                                                                                       no-console
+   97:11  warning  Unexpected console statement                                                                                       no-console
+  134:6   warning  React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array       react-hooks/exhaustive-deps
+  158:7   warning  Unexpected console statement                                                                                       no-console
+  174:7   warning  Unexpected console statement                                                                                       no-console
+  194:7   warning  Unexpected console statement                                                                                       no-console
+  232:7   warning  Unexpected console statement                                                                                       no-console
+  255:7   warning  Unexpected console statement                                                                                       no-console
+  277:7   warning  Unexpected console statement                                                                                       no-console
+  300:7   warning  Unexpected console statement                                                                                       no-console
+  343:6   warning  React Hook useEffect has a missing dependency: 'plants.length'. Either include it or remove the dependency array   react-hooks/exhaustive-deps
+  467:6   warning  React Hook useEffect has a missing dependency: 'checklistItems'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\WeighingBalanceMaster.jsx
+  72:9  error  'uoms' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\WeighingModules.jsx
+  2:18  error  'useEffect' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\dailyverificationlog\DailyVerificationLogExplorer.jsx
+   10:3  error  'XCircle' is defined but never used                   no-unused-vars
+  234:9  error  'parsedStandards' is assigned a value but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\components\submodules\weighingbalance\monthlycalibrationlog\MonthlyCalibrationProcess.jsx
+   50:10  error    'areaNames' is assigned a value but never used  no-unused-vars
+  140:9   warning  Unexpected console statement                    no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\lib\agenticaiClient.js
+  44:5  warning  Unexpected console statement  no-console
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\main.jsx
+  11:1  warning  There should be no empty line within import group  import/order
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\BomCostViewer.jsx
+  14:8  warning  Using exported name 'supabase' as identifier for default import  import/no-named-as-default
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\Contact.jsx
+  2:25  error  'useMemo' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\MarketingLanding.jsx
+  3:10  error  'Link' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\Pricing.jsx
+    9:3   error  'Sparkles' is defined but never used              no-unused-vars
+   48:7   error  'safeTrim' is assigned a value but never used     no-unused-vars
+  270:10  error  'hoveredPlan' is assigned a value but never used  no-unused-vars
+  420:9   error  'goRegister' is assigned a value but never used   no-unused-vars
+  421:9   error  'goLogin' is assigned a value but never used      no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\Register.jsx
+  15:3  error  'CheckCircle2' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\TermsConditions.jsx
+   3:23  error  'Link' is defined but never used         no-unused-vars
+   8:3   error  'LockKeyhole' is defined but never used  no-unused-vars
+  10:3   error  'BookOpen' is defined but never used     no-unused-vars
+  23:3   error  'XCircle' is defined but never used      no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\Welcome.jsx
+  18:3  error  'Users' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\pages\academy\AcademyCertificate.jsx
+  127:9   error  'certRef' is assigned a value but never used           no-unused-vars
+  242:9   error  'completedAtLabel' is assigned a value but never used  no-unused-vars
+  250:9   error  'domainsLabel' is assigned a value but never used      no-unused-vars
+  315:11  error  'HAIR' is assigned a value but never used              no-unused-vars
+  316:11  error  'PAPER' is assigned a value but never used             no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\utils\dispensing.api.js
+  180:3  error  'remark' is defined but never used  no-unused-vars
+
+C:\Users\rxgibsmt\DigitizerX\digitizerxui\src\utils\dxNamingValidator.js
+   25:7   error    'uniq' is assigned a value but never used  no-unused-vars
+   63:3   warning  Unexpected console statement               no-console
+   64:3   warning  Unexpected console statement               no-console
+   65:3   warning  Unexpected console statement               no-console
+   70:3   warning  Unexpected console statement               no-console
+   71:7   warning  Unexpected console statement               no-console
+   71:34  warning  Unexpected console statement               no-console
+   72:3   warning  Unexpected console statement               no-console
+  303:3   warning  Unexpected console statement               no-console
+  304:3   warning  Unexpected console statement               no-console
+  305:3   warning  Unexpected console statement               no-console
+  311:5   warning  Unexpected console statement               no-console
+  313:5   warning  Unexpected console statement               no-console
+  315:5   warning  Unexpected console statement               no-console
+
+Γ£û 306 problems (197 errors, 109 warnings)
+
